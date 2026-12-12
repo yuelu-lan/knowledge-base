@@ -13,6 +13,8 @@
 
 - [claude-code-memory.md](AI/claude-code-memory.md)：Claude Code 记忆管理笔记
 - [skills-inventory.md](AI/skills-inventory.md)：已安装 agent skill 清单（31 个，含来源与使用建议）
+- [windows agy cli 配置.md](AI/windows%20agy%20cli%20配置.md)：Windows 下终端（PowerShell 7 / herdr）与 Antigravity CLI（agy）配置
+- [个人 CC 配置.md](AI/个人%20CC%20配置.md)：个人 Claude Code 配置（用户级 CLAUDE.md 与 permissions）
 
 ### 工具
 
